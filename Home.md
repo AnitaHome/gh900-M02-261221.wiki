@@ -6,3 +6,7 @@
 
 - [[GitHub Flow SOP]]：GitHub Flow 六步驟協作標準流程
 - 使用規範：更新文件時請務必填寫清楚的 **Edit message**
+
+## 最近更新
+
+- 已完成 `GitHub Flow SOP` 與右側自訂導覽欄設定。
