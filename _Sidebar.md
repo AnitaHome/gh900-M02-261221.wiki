@@ -1,7 +1,7 @@
 ### 專案導覽
 
 - [[Home]]
-- [[GitHub-Flow-SOP]]
+- [[GitHub Flow SOP]]
 
 ### 相關資源
 
